@@ -1,0 +1,64 @@
+question,answer
+What is Python?,Python is a popular high-level programming language.
+What is Python used for?,Python is used for AI machine learning web development and automation.
+Who developed Python?,Python was created by Guido van Rossum.
+Is Python easy to learn?,Yes Python is considered beginner friendly.
+What are Python libraries?,Python libraries are collections of reusable code.
+What is a variable?,A variable stores data in a program.
+What is a function?,A function is a reusable block of code.
+What is a loop?,A loop repeats a block of code.
+What is a list?,A list is an ordered collection of items in Python.
+What is a dictionary?,A dictionary stores data in key-value pairs.
+What is Artificial Intelligence?,Artificial Intelligence is the simulation of human intelligence by machines.
+What is AI used for?,AI is used in healthcare education automation and many other fields.
+What is an AI chatbot?,An AI chatbot is software that communicates with users.
+What is generative AI?,Generative AI creates new content such as text images and code.
+What is an AI model?,An AI model is a system trained to perform specific tasks.
+What is machine learning?,Machine learning is a branch of AI that learns patterns from data.
+What is supervised learning?,Supervised learning trains models using labeled data.
+What is unsupervised learning?,Unsupervised learning discovers patterns in unlabeled data.
+What is reinforcement learning?,Reinforcement learning learns through rewards and penalties.
+What is a training dataset?,A training dataset is data used to train a machine learning model.
+What is testing data?,Testing data evaluates a trained machine learning model.
+What is classification?,Classification predicts categories or classes.
+What is regression?,Regression predicts continuous numerical values.
+What is overfitting?,Overfitting occurs when a model learns training data too closely.
+What is underfitting?,Underfitting occurs when a model fails to learn important patterns.
+What is deep learning?,Deep learning uses neural networks with multiple layers.
+What is a neural network?,A neural network is a computing model inspired by the human brain.
+What is a neuron in AI?,A neuron is a basic computational unit in a neural network.
+What is NLP?,NLP stands for Natural Language Processing.
+What is Natural Language Processing?,NLP helps computers process and analyze human language.
+What is tokenization?,Tokenization divides text into smaller units called tokens.
+What are stop words?,Stop words are common words often removed during text processing.
+What is stemming?,Stemming reduces words to their root form.
+What is lemmatization?,Lemmatization converts words into their dictionary base form.
+What is text classification?,Text classification assigns categories to text.
+What is sentiment analysis?,Sentiment analysis identifies emotions or opinions in text.
+What is TF-IDF?,TF-IDF measures the importance of words in documents.
+What is cosine similarity?,Cosine similarity measures the similarity between two vectors.
+What is a chatbot?,A chatbot is a program that communicates with users.
+What is Data Science?,Data Science extracts useful insights from data.
+What is data analysis?,Data analysis examines data to find useful information.
+What is data visualization?,Data visualization presents information through charts and graphs.
+What is a dataset?,A dataset is a collection of related data.
+What is Pandas?,Pandas is a Python library used for data manipulation.
+What is NumPy?,NumPy is a Python library for numerical computing.
+What is Matplotlib?,Matplotlib is a Python library for creating visualizations.
+What is Scikit-learn?,Scikit-learn is a Python library for machine learning.
+What is Streamlit?,Streamlit is a Python framework for creating interactive web applications.
+What is GitHub?,GitHub is a platform for hosting and collaborating on code.
+What is an algorithm?,An algorithm is a sequence of steps to solve a problem.
+What is programming?,Programming is the process of writing instructions for computers.
+question,answer
+"Hi","Hello! Welcome to our AI FAQ Chatbot. How can I help you?"
+"Hello","Hi! How can I assist you today?"
+"Hey","Hey! Nice to meet you. What would you like to know?"
+"Good morning","Good morning! Have a wonderful day. How can I help you?"
+"Good afternoon","Good afternoon! How can I assist you?"
+"Good evening","Good evening! What can I help you with?"
+"How are you","I'm doing great! Thank you for asking. How can I help you?"
+"What's up","Hello! I'm ready to answer your questions."
+"Thank you","You're welcome! Happy to help."
+"Bye","Goodbye! Have a great day."
+"See you later","See you later! Take care."
